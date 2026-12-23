@@ -1,0 +1,43 @@
+# Data directories and files
+data/
+datasets/
+*.csv
+*.tsv
+*.json
+*.jsonl
+*.parquet
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.bin
+*.pt
+*.pth
+
+# STL10 and other torchvision datasets
+stl10_binary/
+
+# Large files
+*.zip
+*.tar
+*.tar.gz
+*.tar.bz2
+*.gz
+*.7z
+
+# Checkpoints and model weights
+checkpoints/
+models/
+*.ckpt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
